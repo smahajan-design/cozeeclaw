@@ -795,3 +795,12 @@ body.wb .kgbtn, body.full .kgbtn { opacity:0; pointer-events:none; }      /* ins
 #sync .nextp { max-width:330px; } #sync .nextp h3 { font-size:17px; } #sync .nextp p { margin:0 0 12px; font-size:14px; line-height:1.45; font-weight:500; color:var(--soft); }
 .syncgo { all:unset; cursor:pointer; display:inline-block; background:var(--green); color:#fff; font-size:14px; font-weight:700; padding:8px 16px; border-radius:999px; transition:background .18s, transform .18s; }
 .syncgo:hover { background:var(--green-d); } .syncgo:active { transform:scale(.96); } .syncgo[disabled] { opacity:.6; cursor:default; } .syncgo[hidden] { display:none; }
+
+/* Inter for the whole interface: headings, buttons, labels and the chat itself (her ask, 10 Dec 2026). The font file is fonts/Inter.ttf (SIL Open Font License, fonts/Inter-OFL.txt).
+   Code inside a chat message keeps a typewriter font, so it still reads as code. To go back to the fonts before, delete this block. */
+@font-face { font-family:"Inter"; font-weight:100 900; font-style:normal; src:url("fonts/Inter.ttf") format("truetype"); }
+:root { --body:"Inter",system-ui,sans-serif; --head:"Inter",system-ui,sans-serif; }
+.msgs, .chat textarea, .marks .row, .qcard, .act, .oticket small { font-family:var(--body); font-feature-settings:normal; }
+.msgs, .chat textarea { font-size:14px; }
+[class^="tg-"], [class*=" tg-"], [id^="tg-"], [class^="tg-"] *, [id^="tg-"] * { font-family:"Inter",system-ui,sans-serif !important; }
+
